@@ -1,0 +1,14 @@
+{
+  "codigo": "MSP-QLPGN-3JU9R-9MJM2",
+  "tipo": "basico",
+  "nome": "Básico",
+  "dataAtivacao": "2026-03-08T21:08:31.269Z",
+  "dataExpiracao": "2026-06-06T21:08:31.269Z",
+  "ativa": true,
+  "diasValidade": 90,
+  "modulos": [
+    "faturas",
+    "pagamentos",
+    "notas-credito"
+  ]
+}
